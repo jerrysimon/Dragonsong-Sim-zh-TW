@@ -4,6 +4,8 @@
 
 [下載最新 Windows 完整包](https://github.com/jerrysimon/Dragonsong-Sim-zh-TW/releases/latest)。將 ZIP 解壓縮到同一個資料夾，執行 `dsr-sim.exe` 即可從 P6 雙龍的第一次龍息開始練習。
 
+v1.2.1-zh-TW 加入可移動的敵方施法介面。按住 **Alt**，用滑鼠左鍵分別拖曳「目標施法條」和「敵方施法列表」。滾輪可以縮放，重新啟動後會保留位置與大小。
+
 | P6 機制 | 預設打法 |
 | --- | --- |
 | 第 1 次龍息 | 攻略三角（補師、D4 固定） |
